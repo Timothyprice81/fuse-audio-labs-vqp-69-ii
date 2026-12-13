@@ -69,3 +69,4 @@ Presets save in the plugin's own format and appear in the built-in browser, sepa
 Vqp 69 Ii is a product of Fuse Audio Labs. Windows is a trademark of Microsoft Corporation. All other trademarks belong to their respective owners.
 
 <!-- m:180cf10db8 -->
+
